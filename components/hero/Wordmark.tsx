@@ -1,13 +1,22 @@
+export function WordmarkGlyph({ color }: { color: string }) {
+  return (
+    <h1
+      className="font-signature text-[clamp(2.5rem,8vw,5.5rem)] leading-none"
+      style={{
+        color,
+        filter: color === "#FFFFFF" ? undefined : "drop-shadow(0 3px 0 rgba(169,95,123,0.35))",
+      }}
+    >
+      swarupa
+    </h1>
+  );
+}
+
 export default function Wordmark() {
   return (
-    <div className="pointer-events-none relative z-10 flex items-center justify-center gap-2">
-      <h1
-        className="font-signature text-[clamp(3.5rem,13vw,9rem)] leading-none text-[#FFF9F5]"
-        style={{ textShadow: "0 1px 24px rgba(58,31,41,0.25)" }}
-      >
-        swarupa
-      </h1>
-      <span className="mt-[-2em] inline-flex h-5 w-8 items-center justify-center rounded-full border border-[#FFF9F5]/50 text-[9px] text-[#FFF9F5]/70">
+    <div className="pointer-events-none relative inline-block">
+      <WordmarkGlyph color="#A95F7B" />
+      <span className="absolute -right-10 top-1 inline-flex h-5 w-8 items-center justify-center rounded-full border border-[#A95F7B]/50 text-[9px] text-[#A95F7B]/80">
         TM
       </span>
     </div>

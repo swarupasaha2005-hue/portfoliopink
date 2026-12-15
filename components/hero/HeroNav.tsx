@@ -1,6 +1,6 @@
 export default function HeroNav() {
   return (
-    <nav className="absolute inset-x-0 top-0 z-20 flex items-center justify-between px-6 py-6 text-[11px] uppercase tracking-[0.18em] text-[#B98599] sm:px-10">
+    <nav className="absolute inset-x-0 top-0 z-20 flex items-center justify-between px-6 py-6 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#B98599] sm:px-10">
       <span>
         SWARUPA<sup className="text-[8px]">™</sup>
       </span>

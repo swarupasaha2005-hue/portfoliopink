@@ -11,10 +11,10 @@ export default function Hero() {
       style={{ backgroundColor: "#F4DCE5" }}
     >
       <HeroNav />
-      <FloatingMosaic />
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
         <Wordmark />
       </div>
+      <FloatingMosaic />
       <BottomCaption />
       <GrainOverlay />
     </section>

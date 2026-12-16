@@ -7,7 +7,12 @@ export const profile = {
 };
 
 export const about = {
-  body: "Computer Engineering (AI) student at IEM Kolkata, passionate about full-stack development and Web3 technologies. Serving as a Stellar Ambassador, I compete in hackathons, build decentralized applications, and contribute to open-source projects.",
+  greeting: "Hey, I'm Swarupa Saha, a Computer Engineering (AI) student at IEM Kolkata.",
+  paragraphs: [
+    "I'm into building things that actually do stuff, from full stack applications to decentralized technologies. As a Stellar Ambassador, I'm pretty deep into the Web3 rabbit hole, spending my time at hackathons, exploring the ecosystem, contributing to developer initiatives, and turning random ideas into actual products. Basically, if there's something new to learn or build, I'm probably already looking into it.",
+    "But there's more to me than just code and commit messages. I'm a dancer, a swimmer, and a competitive spirit at heart (with a few trophies to prove it). I love music, always have a playlist running somewhere, and went through my quintessential K-pop girl era growing up. Now? You'll probably catch me listening to Don Toliver like my entire existence depends on it.",
+    "I love exploring new things, learning stuff I probably don't need to know yet, and occasionally getting way too invested in projects at 3 AM. Somewhere between writing code, chasing ideas, dancing, swimming, and romanticising the little things, I'm just figuring it all out.",
+  ],
 };
 
 export const experience = [

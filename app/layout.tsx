@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, Bubblegum_Sans } from "next/font/google";
+import { Space_Grotesk, Inter, Bubblegum_Sans, Quicksand } from "next/font/google";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -19,6 +19,12 @@ const bubblegumSans = Bubblegum_Sans({
   weight: "400",
 });
 
+const quicksand = Quicksand({
+  variable: "--font-quicksand",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+});
+
 export const metadata: Metadata = {
   title: "Swarupa Saha — Full Stack Developer × Web3 Builder",
   description:
@@ -29,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${bubblegumSans.variable} h-full antialiased`}
+      className={`${spaceGrotesk.variable} ${inter.variable} ${bubblegumSans.variable} ${quicksand.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground font-sans">
         {children}

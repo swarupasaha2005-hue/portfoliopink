@@ -14,7 +14,7 @@ const links = [
 
 export default function Footer() {
   return (
-    <footer className="mx-auto w-full max-w-5xl border-t border-line/15 px-6 py-20 sm:px-10">
+    <footer id="contact" className="mx-auto w-full max-w-5xl border-t border-line/15 px-6 py-20 sm:px-10">
       <div className="flex flex-col items-start justify-between gap-10 sm:flex-row sm:items-end">
         <motion.div
           initial={{ opacity: 0, y: 16 }}

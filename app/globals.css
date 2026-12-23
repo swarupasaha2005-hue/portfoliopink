@@ -29,3 +29,30 @@ body {
   background: var(--accent);
   color: var(--background);
 }
+
+@keyframes grain-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-grain-flicker {
+  animation: grain-flicker 0.2s steps(1, end) infinite;
+}
+
+@keyframes scanline-scroll {
+  from {
+    background-position-y: 0;
+  }
+  to {
+    background-position-y: 6px;
+  }
+}
+
+.animate-scanline-scroll {
+  animation: scanline-scroll 0.15s linear infinite;
+}

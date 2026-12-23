@@ -89,7 +89,7 @@ function ProjectsFolderCue({ start, scrollYProgress }: { start: number; scrollYP
 
   return (
     <motion.a
-      href="#projects"
+      href="/projects"
       style={{ scale, opacity }}
       className="absolute left-1/2 top-1/2 z-50 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-1.5"
     >

@@ -60,24 +60,32 @@ export const skills = [
 
 export const projects = [
   {
-    name: "NOVAIRE",
-    description: "Fixed-Yield Protocol on Stellar",
-    tag: "DeFi",
+    name: "Pakt",
+    description: "Group Trading Vault on NEAR",
+    tag: "NEAR",
+    image: "/projects/01-pakt.png",
+    repoUrl: "https://github.com/swarupasaha2005-hue/pakt",
   },
   {
     name: "Doodle",
     description: "On-Chain Freelance Protocol",
     tag: "Solana",
+    image: "/projects/02-doodle-ballerina-wide.png",
+    repoUrl: "https://github.com/swarupasaha2005-hue/doodle-hexa",
+  },
+  {
+    name: "Novaire",
+    description: "Intent-Based Fixed Yield Protocol on Stellar",
+    tag: "DeFi",
+    image: "/projects/03-novaire.jpg",
+    repoUrl: "https://github.com/swarupasaha2005-hue/Novaire",
   },
   {
     name: "Credence",
-    description: "Lending on Stellar",
+    description: "Overcollateralized Lending on Stellar",
     tag: "DeFi",
-  },
-  {
-    name: "PayDrip",
-    description: "Automated On-Chain Payments",
-    tag: "Payments",
+    image: "/projects/04-credence.jpg",
+    repoUrl: "https://github.com/swarupasaha2005-hue/CREDENCE",
   },
 ];
 
